@@ -1,0 +1,153 @@
+
+y01_lazhuren.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dianju
+  rotate: false
+  xy: 716, 285
+  size: 305, 227
+  orig: 305, 227
+  offset: 0, 0
+  index: -1
+qunzi_n
+  rotate: false
+  xy: 193, 629
+  size: 144, 149
+  orig: 144, 149
+  offset: 0, 0
+  index: -1
+shenti
+  rotate: 180
+  xy: 214, 452
+  size: 494, 570
+  orig: 494, 570
+  offset: 0, 0
+  index: -1
+shenti1
+  rotate: false
+  xy: 795, 96
+  size: 219, 109
+  orig: 219, 109
+  offset: 0, 0
+  index: -1
+shouhuo
+  rotate: false
+  xy: 681, 642
+  size: 248, 380
+  orig: 248, 380
+  offset: 0, 0
+  index: -1
+shouzhi
+  rotate: false
+  xy: 891, 873
+  size: 53, 150
+  orig: 53, 150
+  offset: 0, 0
+  index: -1
+shouzhi2
+  rotate: false
+  xy: 939, 859
+  size: 59, 164
+  orig: 59, 164
+  offset: 0, 0
+  index: -1
+tou
+  rotate: 270
+  xy: 376, 134
+  size: 157, 148
+  orig: 157, 148
+  offset: 0, 0
+  index: -1
+touhuo
+  rotate: 270
+  xy: 519, 379
+  size: 305, 308
+  orig: 305, 308
+  offset: 0, 0
+  index: -1
+touhuo1
+  rotate: false
+  xy: 829, 537
+  size: 174, 103
+  orig: 174, 103
+  offset: 0, 0
+  index: -1
+touyan
+  rotate: false
+  xy: 305, 278
+  size: 308, 307
+  orig: 308, 307
+  offset: 0, 0
+  index: -1
+tui_n
+  rotate: true
+  xy: 47, 221
+  size: 141, 353
+  orig: 141, 353
+  offset: 0, 0
+  index: -1
+tx
+  rotate: false
+  xy: 2, 988
+  size: 14, 35
+  orig: 14, 35
+  offset: 0, 0
+  index: -1
+tx11
+  rotate: false
+  xy: 2, 376
+  size: 301, 646
+  orig: 301, 646
+  offset: 0, 0
+  index: -1
+tx2
+  rotate: false
+  xy: 18, 991
+  size: 13, 31
+  orig: 13, 31
+  offset: 0, 0
+  index: -1
+tx3
+  rotate: false
+  xy: 33, 1005
+  size: 15, 17
+  orig: 15, 17
+  offset: 0, 0
+  index: -1
+tx4
+  rotate: false
+  xy: 50, 1006
+  size: 13, 16
+  orig: 13, 16
+  offset: 0, 0
+  index: -1
+xin
+  rotate: false
+  xy: 429, 955
+  size: 50, 66
+  orig: 50, 66
+  offset: 0, 0
+  index: -1
+ydabi
+  rotate: true
+  xy: 170, 125
+  size: 120, 202
+  orig: 120, 202
+  offset: 0, 0
+  index: -1
+yshou
+  rotate: 270
+  xy: 628, 154
+  size: 210, 394
+  orig: 210, 394
+  offset: 0, 0
+  index: -1
+zui
+  rotate: false
+  xy: 353, 975
+  size: 75, 47
+  orig: 75, 47
+  offset: 0, 0
+  index: -1

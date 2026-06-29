@@ -1,0 +1,146 @@
+
+y01_yehuohuanxingshi.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+yehuo_Lshangbi18_n
+  rotate: false
+  xy: 941, 898
+  size: 70, 121
+  orig: 70, 121
+  offset: 0, 0
+  index: -1
+yehuo_Lshou16_n
+  rotate: false
+  xy: 941, 773
+  size: 57, 123
+  orig: 57, 123
+  offset: 0, 0
+  index: -1
+yehuo_Ltexiao01_n
+  rotate: true
+  xy: 328, 506
+  size: 202, 211
+  orig: 202, 211
+  offset: 0, 0
+  index: -1
+yehuo_Lxiaobi17_n
+  rotate: true
+  xy: 208, 335
+  size: 150, 115
+  orig: 150, 115
+  offset: 0, 0
+  index: -1
+yehuo_Rdabi09
+  rotate: false
+  xy: 594, 57
+  size: 129, 138
+  orig: 129, 138
+  offset: 0, 0
+  index: -1
+yehuo_Rshou07
+  rotate: true
+  xy: 818, 197
+  size: 115, 148
+  orig: 115, 148
+  offset: 0, 0
+  index: -1
+yehuo_Rtexiao02
+  rotate: true
+  xy: 666, 241
+  size: 192, 150
+  orig: 192, 150
+  offset: 0, 0
+  index: -1
+yehuo_Rxiaobi08
+  rotate: false
+  xy: 725, 63
+  size: 109, 132
+  orig: 109, 132
+  offset: 0, 0
+  index: -1
+yehuo_beihoutexiao20_n
+  rotate: true
+  xy: 2, 17
+  size: 225, 255
+  orig: 225, 255
+  offset: 0, 0
+  index: -1
+yehuo_beihoutexiao21_n
+  rotate: true
+  xy: 544, 699
+  size: 320, 395
+  orig: 320, 395
+  offset: 0, 0
+  index: -1
+yehuo_jianjia05_n
+  rotate: false
+  xy: 2, 270
+  size: 204, 215
+  orig: 204, 215
+  offset: 0, 0
+  index: -1
+yehuo_jianjia15_n
+  rotate: true
+  xy: 843, 314
+  size: 130, 174
+  orig: 130, 174
+  offset: 0, 0
+  index: -1
+yehuo_qun10_n
+  rotate: true
+  xy: 328, 244
+  size: 260, 206
+  orig: 260, 206
+  offset: 0, 0
+  index: -1
+yehuo_qun11_n
+  rotate: false
+  xy: 2, 487
+  size: 324, 221
+  orig: 324, 221
+  offset: 0, 0
+  index: -1
+yehuo_qun12_n
+  rotate: true
+  xy: 456, 46
+  size: 196, 136
+  orig: 196, 136
+  offset: 0, 0
+  index: -1
+yehuo_qun13_n
+  rotate: false
+  xy: 2, 710
+  size: 540, 309
+  orig: 540, 309
+  offset: 0, 0
+  index: -1
+yehuo_qun19_n
+  rotate: true
+  xy: 259, 45
+  size: 197, 195
+  orig: 197, 195
+  offset: 0, 0
+  index: -1
+yehuo_shengti14_n
+  rotate: false
+  xy: 843, 446
+  size: 176, 251
+  orig: 176, 251
+  offset: 0, 0
+  index: -1
+yehuo_tou06_n
+  rotate: true
+  xy: 541, 435
+  size: 262, 300
+  orig: 262, 300
+  offset: 0, 0
+  index: -1
+yehuo_yaodai04_n
+  rotate: true
+  xy: 536, 260
+  size: 173, 128
+  orig: 173, 128
+  offset: 0, 0
+  index: -1
