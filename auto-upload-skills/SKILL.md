@@ -76,3 +76,47 @@ description: 将 ~/.cursor/skills/ 下的 skill 目录自动上传到指定 GitH
 - commit body 需包含实际变更的文件清单及变更类型。
 - 若 git push 需要身份验证，依赖 `gh` 已登录。
 - 上传前**必须**检查变更，未变更 skill 不得重复上传。
+
+## 常见环境问题与排查
+
+### `gh` 命令未找到
+
+原因：`gh` 安装后 PATH 未包含安装目录，或者当前 shell 会话是旧会话。
+
+排查与修复：
+
+```powershell
+# 1. 先确认 gh 是否真的已安装
+where.exe gh
+
+# Windows 常见安装路径
+Get-ChildItem -Path "C:\Program Files","C:\Program Files (x86)","$env:LOCALAPPDATA\Programs" -Filter "gh.exe" -Recurse -ErrorAction SilentlyContinue | Select-Object -First 5 -ExpandProperty FullName
+
+# 2. 临时把 gh 加入 PATH
+$env:PATH = "C:\Program Files\GitHub CLI;" + $env:PATH
+gh auth status
+```
+
+如果 `gh auth status` 正常，说明只是 PATH 问题；临时加上 `C:\Program Files\GitHub CLI` 即可继续执行。若需持久生效，可把该目录加入用户 PATH。
+
+### `git clone` 连接 GitHub 超时
+
+原因：执行环境可能访问 GitHub 443 不通，或 git 默认走了代理/SSL 验证异常。
+
+排查与修复：
+
+```powershell
+# 1. 先测试网络连通性
+ping github.com -n 2
+
+# 2. 尝试切换协议
+git clone https://github.com/backlight1212/MySkills.git repo
+
+# 3. 如 HTTPS 持续失败，可尝试：
+# - 检查是否有公司/系统代理，若有需配置 git 代理
+# - 或换到可直接访问 GitHub 的网络环境执行
+```
+
+### 必须由用户终端执行的情形
+
+如果上述修复后仍无法连接，而用户终端可正常访问 GitHub，则应要求用户在终端执行本 skill 的最终命令，并将输出返回给 AI 做结果核对。
